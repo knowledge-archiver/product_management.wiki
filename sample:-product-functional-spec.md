@@ -1,4 +1,8 @@
 **Table of Contents**
+<details>
+<summary>Click here to expand...</summary>
+<pre>
+<code>
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [Google Places Detail](#google-places-detail)
@@ -14,6 +18,9 @@
 	- [Reference](#reference)
 
 <!-- /TOC -->
+</code>
+</pre>
+</details>
 
 # Google Places Detail
 Based on this [document](https://developers.google.com/places/web-service/details?hl=ja#PlaceDetails), let me try to create a product specification about part of Google Map.
