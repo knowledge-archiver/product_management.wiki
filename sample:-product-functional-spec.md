@@ -1,8 +1,6 @@
 **Table of Contents**
 <details>
 <summary>Click here to expand...</summary>
-<pre>
-<code>
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [Google Places Detail](#google-places-detail)
@@ -18,8 +16,6 @@
 	- [Reference](#reference)
 
 <!-- /TOC -->
-</code>
-</pre>
 </details>
 
 # Google Places Detail
